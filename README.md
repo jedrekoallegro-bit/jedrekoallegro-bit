@@ -1,6 +1,6 @@
-# AI Product Lead · Data Analysis & Research Systems
+# AI Trainer & Evaluator | AI Product Lead | Data Analyst
 
-**Data Analysis · AI Training & Evaluation · Market & Risk Intelligence · Product Development · Quality Assurance**
+**AI Training & Evaluation · Analytical Systems · Market & Risk Intelligence · Product Development · Quality Assurance**
 
 I design, build and evaluate AI-assisted analytical systems and digital products. My work combines structured data acquisition, source validation, contextual analysis, evidence-based decision support and disciplined product delivery — across financial markets, knowledge platforms, science education and commercial technology. Alongside my own projects, I work professionally in bilingual AI evaluation, applying structured quality criteria to model outputs.
 
