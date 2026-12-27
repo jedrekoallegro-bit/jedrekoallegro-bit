@@ -11,7 +11,7 @@ I design, build and evaluate AI-assisted analytical systems and digital products
 ## Professional experience
 
 ### AI Trainer / Bilingual AI Evaluator
-**Polish & English · Contract · November 2026 – present**
+**Polish & English · November 2026 – present**
 
 I evaluate AI-generated speech and conversational outputs against structured quality rubrics, combining linguistic judgement, precise evidence collection and systematic comparative assessment.
 
@@ -101,7 +101,7 @@ An independent, evidence-first platform investigating misinformation, pseudoscie
 - **My contribution:** product conception, knowledge architecture requirements, editorial workflow design, AI-assisted delivery, QA, and production release decisions.
 
 ### 04 / Solar System Explorer — Interactive Astronomy & EdTech
-**Live beta:** [Explore the Solar System](https://claimbyclaim.com/solar.system/)
+**Live:** [Explore the Solar System](https://claimbyclaim.com/solar.system/)
 
 An interactive educational experience for understanding astronomical scale — from planets and the outer Solar System to nearby stars.
 
