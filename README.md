@@ -1,45 +1,74 @@
-# Digital Product Lead · AI Product Builder
+# AI Product Lead · Data Analysis & Research Systems
 
-**Product Development · Quality Assurance · AI Operations · Creative Technology**
+**Data Analysis · AI Training & Evaluation · Market & Risk Intelligence · Product Development · Quality Assurance**
 
-I build and improve real-world digital products with AI coding agents, combining product strategy, structured requirements, functional QA, and disciplined delivery. My work spans evidence-based knowledge systems, interactive science education, generative art, market-research tooling, and commercial web platforms.
+I design, build and evaluate AI-assisted analytical systems and digital products. My work combines structured data acquisition, source validation, contextual analysis, evidence-based decision support and disciplined product delivery — across financial markets, knowledge platforms, science education and commercial technology. Alongside my own projects, I work professionally in bilingual AI evaluation, applying structured quality criteria to model outputs.
 
-**My role:** product vision and decisions, feature specifications, acceptance criteria, agent coordination, testing, release reviews, and ongoing improvement. AI coding agents support much of the implementation; I do not position myself as a traditional full-time software engineer.
+**My role:** analytical methodology, product vision, specifications, acceptance criteria, AI agent coordination, data-quality assessment, functional QA and release decisions. AI agents support implementation and research execution; I do not position myself as a traditional full-time software engineer.
+
+---
+
+## Professional experience
+
+### AI Trainer / Bilingual AI Evaluator
+**Polish & English · Contract · November 2026 – present**
+
+I evaluate AI-generated speech and conversational outputs against structured quality rubrics, combining linguistic judgement, precise evidence collection and systematic comparative assessment.
+
+- **Model output evaluation:** assess audio and speech quality, naturalness, prosody, pacing, articulation and conversational interaction; compare alternative outputs using defined evaluation criteria.
+- **Evidence-based annotation:** identify and classify relevant issues, document observations with precise terminology and timestamped evidence where required, and distinguish perceptual observations from technical assumptions.
+- **Quality calibration:** incorporate reviewer feedback, refine evaluation consistency and apply human-in-the-loop QA to support reliable AI evaluation.
+
+This role complements my independent analytical systems work: both require careful observation, structured classification, evidence validation, contextual judgement and consistent quality standards.
+
+*Client-specific workflows, evaluation materials and internal tools are not disclosed.*
 
 ---
 
 ## Selected products & projects
 
-### 01 / Claim by Claim — Evidence & Knowledge Platform
-**Live:** [claimbyclaim.com](https://claimbyclaim.com/)
+### 01 / Crypto Macro Watch — Macro & Structural Risk Intelligence
+**Status:** operational private analytical system · ongoing validation
 
-An independent, evidence-first platform investigating misinformation, pseudoscience, conspiracy theories, and viral claims. It connects claims, investigations, evidence, original sources, and educational resources, so readers can follow the reasoning rather than simply trust a verdict.
+An autonomous, AI-assisted analytical system for monitoring global macroeconomic conditions, market liquidity, investor risk appetite and emerging structural risks, with a specific focus on their transmission into BTC and altcoin markets over a 1–14 day research horizon.
 
-- 200+ published investigations; structured knowledge model and connected learning content.
-- Research and editorial workflows, source traceability, search/discovery, and a visual Knowledge Graph.
-- **Stack:** Astro, JavaScript/TypeScript, GitHub, Cloudflare Pages and Pages Functions.
-- **My contribution:** product conception, knowledge architecture requirements, editorial workflow design, AI-assisted delivery, QA, and production release decisions.
+**Not a news screener.** The system goes beyond identifying headlines: it validates data and sources, compares observations across asset classes and time windows, evaluates causality and uncertainty, detects meaningful changes in an evolving risk narrative, and publishes only when the evidence supports a material update.
 
-### 02 / Solar System Explorer — Interactive Astronomy & EdTech
-**Live beta:** [Explore the Solar System](https://claimbyclaim.com/solar.system/)
+[![Macro Watch — Functional analytical workflow](images/macro-watch-functional.svg)](images/macro-watch-functional.svg)
 
-An interactive educational experience for understanding astronomical scale — from planets and the outer Solar System to nearby stars.
+*Functional architecture — from multi-source acquisition to contextual analysis, novelty and materiality assessment, and evidence-qualified publication.*
 
-- 2D/3D views and linear/logarithmic distance modes.
-- Comparisons of physical distances, light-travel time, and hypothetical journey durations.
-- Scientific context with explicit distinctions between measured data, approximations, and artistic visualisation.
-- **Focus:** educational UX, visual explanation, user controls, and QA of complex interactive behaviour.
+#### Analytical coverage
 
-### 03 / Hidden Dimension — Generative Art Environment
-**Live:** [Hidden Dimension](https://claimbyclaim.com/hidden.dimension/)
+| Domain | Analytical focus |
+| --- | --- |
+| US macro & monetary policy | Fed expectations, inflation, employment, growth; actual vs consensus vs previous |
+| FX & fixed income | USD/JPY, broad USD, Treasury curve, real yields, inflation expectations, Japanese rates and carry risk |
+| Global liquidity & credit | Central-bank policy, reserves, QT/QE, funding conditions, TGA/RRP, credit spreads and capital flows |
+| Cross-asset risk appetite | Equities, volatility, market breadth, energy, geopolitics and cross-market divergence |
+| Structural risk & investor confidence | AI infrastructure financing, CAPEX vs monetisation, valuations, chip export controls, local data-centre restrictions, cyber and quantum risks |
+| Crypto transmission | BTC/ETH spot, altcoin relative strength, ETF/spot flows, derivatives and liquidity where verified |
 
-An interactive creative environment for exploring light, motion, form, and matter through real-time visuals.
+**Analytical methodology:** source and timestamp validation; comparison against prior events and expectations; cross-asset transmission analysis; differentiation between policy announcements and implemented measures, local disruption and systemic risk, theoretical vulnerabilities and verified incidents; evidence-based novelty and materiality gates; conditional scenarios and invalidation criteria.
 
-- **[Space Lab](https://claimbyclaim.com/hidden.dimension/space-lab/)** — 12 astrophysics-inspired generative scenes; controls for exploring and exporting original still artwork.
-- **[Fluid Lab](https://claimbyclaim.com/hidden.dimension/fluid-lab/)** — experimental, evolving creative workbench for liquid-like flows, smoke, colour and thermal effects. **Public experimental build / in development**, not a validated physics simulation.
-- **Focus:** creative technology, WebGL/GPU visuals, interaction design, iteration, visual QA, and performance-aware experimentation.
+The structural-risk layer is open-ended: for example, it evaluates whether changes in AI infrastructure financing, permitting, or investment restrictions are isolated developments or credible broader risk catalysts. A repeated headline is not itself a new event; a verified escalation, reversal or change in consequences may justify renewed analysis.
 
-### 04 / Crypto Entry Watch — Trading Research Console
+[![Macro Watch — Technical architecture](images/macro-watch-technical.svg)](images/macro-watch-technical.svg)
+
+*Technical architecture — a scheduled AI runtime, version-controlled analytical specification, live data connectors, auditable run history and conditional alert delivery.*
+
+- **Execution:** scheduled evaluation every six hours, including weekends; direct market-data connectors and web-based acquisition, with source and timestamp checks.
+- **Control & observability:** versioned GitHub specification with a pinned fallback; append-only execution receipts recording acquisition, data gaps, QA and publication decisions; targeted historical comparison.
+- **Outputs:** selective analytical alerts with linked evidence, risk-regime assessment, transmission channels, conditional scenarios and explicit limitations. No routine status messages to the user.
+- **Validation:** operational runs are reviewed against recorded receipts. Incomplete data, missing receipts and unverified delivery remain distinct from a legitimate no-alert decision. Analytical coverage is not yet consistently complete.
+
+**Stack:** ChatGPT scheduled automation, AI-assisted research runtime, GitHub, web research and market-data API connectors. Read-only market monitoring; no automated order execution.
+
+**My contribution:** research system concept, multi-domain analytical framework, data acquisition and validation requirements, cross-asset and structural-risk logic, publication gates, auditability, operational diagnostics, iterative testing and QA.
+
+*Private implementation: public portfolio documentation only. No operational configuration, credentials, private research records or claims of investment performance.*
+
+### 02 / Crypto Entry Watch — Trading Research Console
 **Status:** private R&D / phased production implementation
 
 A research-first trading console for monitoring crypto-market conditions, structuring potential entry setups, and supporting disciplined human review. It is a decision-support system, **not an autonomous trading engine**.
@@ -61,7 +90,36 @@ A research-first trading console for monitoring crypto-market conditions, struct
 
 *Private project: source code, operational endpoints, configurations, and internal research artifacts are not published in this profile.*
 
-### 05 / TechMac — Commercial Website & Business Workflows
+### 03 / Claim by Claim — Evidence & Knowledge Platform
+**Live:** [claimbyclaim.com](https://claimbyclaim.com/)
+
+An independent, evidence-first platform investigating misinformation, pseudoscience, conspiracy theories, and viral claims. It connects claims, investigations, evidence, original sources, and educational resources, so readers can follow the reasoning rather than simply trust a verdict.
+
+- 200+ published investigations; structured knowledge model and connected learning content.
+- Research and editorial workflows, source traceability, search/discovery, and a visual Knowledge Graph.
+- **Stack:** Astro, JavaScript/TypeScript, GitHub, Cloudflare Pages and Pages Functions.
+- **My contribution:** product conception, knowledge architecture requirements, editorial workflow design, AI-assisted delivery, QA, and production release decisions.
+
+### 04 / Solar System Explorer — Interactive Astronomy & EdTech
+**Live beta:** [Explore the Solar System](https://claimbyclaim.com/solar.system/)
+
+An interactive educational experience for understanding astronomical scale — from planets and the outer Solar System to nearby stars.
+
+- 2D/3D views and linear/logarithmic distance modes.
+- Comparisons of physical distances, light-travel time, and hypothetical journey durations.
+- Scientific context with explicit distinctions between measured data, approximations, and artistic visualisation.
+- **Focus:** educational UX, visual explanation, user controls, and QA of complex interactive behaviour.
+
+### 05 / Hidden Dimension — Generative Art Environment
+**Live:** [Hidden Dimension](https://claimbyclaim.com/hidden.dimension/)
+
+An interactive creative environment for exploring light, motion, form, and matter through real-time visuals.
+
+- **[Space Lab](https://claimbyclaim.com/hidden.dimension/space-lab/)** — 12 astrophysics-inspired generative scenes; controls for exploring and exporting original still artwork.
+- **[Fluid Lab](https://claimbyclaim.com/hidden.dimension/fluid-lab/)** — experimental, evolving creative workbench for liquid-like flows, smoke, colour and thermal effects. **Public experimental build / in development**, not a validated physics simulation.
+- **Focus:** creative technology, WebGL/GPU visuals, interaction design, iteration, visual QA, and performance-aware experimentation.
+
+### 06 / TechMac — Commercial Website & Business Workflows
 **Live:** [techmac.pl](https://techmac.pl/)
 
 A real business platform supporting Apple product sales, refurbished equipment, technical service, customer enquiries, and financing workflows. TechMac also reflects my long-term experience in technical support and QA since 2010.
@@ -88,11 +146,11 @@ I distinguish **functional verification** from **deep code review**: when implem
 
 **Product & quality:** Product Discovery · Product Development · Product Ownership · QA · Acceptance Criteria · Regression Testing · Release Management
 
-**AI & data:** AI Coding Agents · AI Operations · Research Workflows · Data Validation · API Integrations · Automated Monitoring
+**AI & data:** Data Analysis · AI Training & Evaluation · Human-in-the-Loop QA · Evidence-Based Annotation · Evaluation Calibration · Market & Structural Risk Intelligence · Cross-Asset Analysis · Data Acquisition & Validation · Research Workflows · AI Operations · API Integrations · Automated Monitoring
 
 **Technology used across projects:** GitHub · Git/PRs · GitHub Actions · Cloudflare Pages/Workers/D1 · Astro · JavaScript/TypeScript · Three.js/WebGL · WordPress/PHP · SQL
 
-**Domains:** Evidence & Knowledge Platforms · EdTech · Creative Technology · Interactive Visualisation · Market Research Systems · E-commerce & IT Services
+**Domains:** Macro & Market Intelligence · Evidence & Knowledge Platforms · EdTech · Creative Technology · Interactive Visualisation · Market Research Systems · E-commerce & IT Services
 
 ---
 
@@ -103,4 +161,5 @@ I distinguish **functional verification** from **deep code review**: when implem
 - [Hidden Dimension](https://claimbyclaim.com/hidden.dimension/) — generative-art environment, Space Lab and Fluid Lab
 - [TechMac](https://techmac.pl/) — business website, commerce, support, and financing journeys
 
-> **Product thinking + independent QA + AI-assisted implementation.** My goal is to ship useful, understandable software with verifiable outcomes.
+> **Analytical thinking + human AI evaluation + evidence-based decision support + independent QA.** My goal is to build and evaluate useful, understandable systems with verifiable outcomes.
+
